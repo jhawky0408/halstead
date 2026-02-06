@@ -133,7 +133,7 @@ onMounted(() => {
             class="mb-10 md:mb-14 transition-all duration-1000 delay-300"
             :class="loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'"
           >
-            <h2 class="neg font-display text-realty-dark leading-[1.05] sm:whitespace-nowrap">
+            <h2 class="neg font-display text-realty-dark leading-[1.05] lg:whitespace-nowrap">
               <span class="font-extrabold text-[2.2rem] sm:text-[3rem] md:text-[3.8rem] lg:text-[3.4rem] xl:text-[4.2rem]">
                 Meet
               </span>
@@ -182,23 +182,23 @@ onMounted(() => {
             class="grid grid-cols-3 gap-0 mb-12 transition-all duration-1000 delay-[700ms]"
             :class="loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-3'"
           >
-            <div class="pr-6 md:pr-8">
-              <span class="neg font-display font-bold text-realty-dark text-[2rem] md:text-[2.6rem] leading-none">
+            <div class="pr-4 sm:pr-6 md:pr-8">
+              <span class="neg font-display font-bold text-realty-dark text-[1.6rem] sm:text-[2rem] md:text-[2.6rem] leading-none">
                 $200M<span class="text-realty-gold">+</span>
               </span>
-              <p class="text-realty-dark/25 text-[9px] md:text-[10px] font-display tracking-[0.2em] uppercase mt-2.5">Career Sales</p>
+              <p class="text-realty-dark/25 text-[8px] sm:text-[9px] md:text-[10px] font-display tracking-[0.2em] uppercase mt-2.5">Career Sales</p>
             </div>
-            <div class="border-l border-realty-dark/[0.06] pl-6 md:pl-8 pr-6 md:pr-8">
-              <span class="neg font-display font-bold text-realty-dark text-[2rem] md:text-[2.6rem] leading-none">
+            <div class="border-l border-realty-dark/[0.06] pl-4 sm:pl-6 md:pl-8 pr-4 sm:pr-6 md:pr-8">
+              <span class="neg font-display font-bold text-realty-dark text-[1.6rem] sm:text-[2rem] md:text-[2.6rem] leading-none">
                 150<span class="text-realty-gold">+</span>
               </span>
-              <p class="text-realty-dark/25 text-[9px] md:text-[10px] font-display tracking-[0.2em] uppercase mt-2.5">Families</p>
+              <p class="text-realty-dark/25 text-[8px] sm:text-[9px] md:text-[10px] font-display tracking-[0.2em] uppercase mt-2.5">Families</p>
             </div>
-            <div class="border-l border-realty-dark/[0.06] pl-6 md:pl-8">
-              <span class="neg font-display font-bold text-realty-dark text-[2rem] md:text-[2.6rem] leading-none">
+            <div class="border-l border-realty-dark/[0.06] pl-4 sm:pl-6 md:pl-8">
+              <span class="neg font-display font-bold text-realty-dark text-[1.6rem] sm:text-[2rem] md:text-[2.6rem] leading-none">
                 98<span class="text-realty-gold">%</span>
               </span>
-              <p class="text-realty-dark/25 text-[9px] md:text-[10px] font-display tracking-[0.2em] uppercase mt-2.5">Satisfaction</p>
+              <p class="text-realty-dark/25 text-[8px] sm:text-[9px] md:text-[10px] font-display tracking-[0.2em] uppercase mt-2.5">Satisfaction</p>
             </div>
           </div>
 

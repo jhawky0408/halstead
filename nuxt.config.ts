@@ -10,6 +10,7 @@ export default defineNuxtConfig({
     { path: '~/components/listings', pathPrefix: false },
     { path: '~/components/contact', pathPrefix: false },
     { path: '~/components/listing', pathPrefix: false },
+    { path: '~/components/open-house', pathPrefix: false },
   ],
   image: {
     domains: ['images.unsplash.com'],

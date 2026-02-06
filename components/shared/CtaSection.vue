@@ -38,8 +38,8 @@
           <div class="flex flex-wrap items-center gap-4" data-aos="fade-up" data-aos-delay="100">
             <NuxtLink
               to="/contact"
-              class="group inline-flex items-center gap-3 btn-glow text-white text-[11px]
-                     font-display font-semibold tracking-[0.15em] uppercase px-8 py-4 rounded-full"
+              class="group inline-flex items-center justify-center gap-3 btn-glow text-white text-[11px]
+                     font-display font-semibold tracking-[0.15em] uppercase px-6 sm:px-8 py-4 rounded-full w-full sm:w-auto"
             >
               Schedule Consultation
               <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">

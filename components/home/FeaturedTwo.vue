@@ -101,7 +101,7 @@ const romanNumerals = ['I', 'II', 'III', 'IV', 'V', 'VI']
         <NuxtImg
           :src="listing.image"
           :alt="listing.address"
-          class="w-full h-[55vh] sm:h-[60vh] md:h-[70vh] lg:h-[80vh] object-cover"
+          class="w-full h-[50vh] sm:h-[60vh] md:h-[70vh] lg:h-[80vh] object-cover"
           loading="lazy"
         />
 
@@ -135,13 +135,13 @@ const romanNumerals = ['I', 'II', 'III', 'IV', 'V', 'VI']
           :class="loaded ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-3'"
         >
           <p class="text-white/35 text-[9px] tracking-[.3em] uppercase mb-1">Asking Price</p>
-          <span class="font-display font-bold text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-none tracking-tight">
+          <span class="font-display font-bold text-white text-2xl sm:text-3xl md:text-5xl lg:text-6xl leading-none tracking-tight">
             {{ listing.price }}
           </span>
         </div>
 
         <!-- Bottom content overlay -->
-        <div class="absolute bottom-0 left-0 right-0 px-6 md:px-10 lg:px-16 pb-12 md:pb-16 lg:pb-20 z-10">
+        <div class="absolute bottom-0 left-0 right-0 px-5 sm:px-6 md:px-10 lg:px-16 pb-8 sm:pb-12 md:pb-16 lg:pb-20 z-10">
           <div
             class="max-w-[1400px] mx-auto transition-all duration-1000 delay-[600ms]"
             :class="loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'"
@@ -157,7 +157,7 @@ const romanNumerals = ['I', 'II', 'III', 'IV', 'V', 'VI']
             </h3>
 
             <!-- Stats row inline -->
-            <div class="flex items-center gap-5 md:gap-7">
+            <div class="flex items-center gap-3 sm:gap-5 md:gap-7">
               <template v-for="(stat, i) in stats" :key="stat.label">
                 <div v-if="i > 0" class="w-px h-7 bg-white/15" />
                 <div class="text-center">
@@ -239,7 +239,7 @@ const romanNumerals = ['I', 'II', 'III', 'IV', 'V', 'VI']
 
 <style scoped>
 .featured-address {
-  font-size: clamp(1.8rem, 4.5vw, 3.8rem);
+  font-size: clamp(1.4rem, 4.5vw, 3.8rem);
 }
 
 .featured-btn {

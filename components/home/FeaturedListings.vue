@@ -86,7 +86,7 @@ onMounted(() => {
           to="/listings"
           class="listings-view-btn inline-flex items-center justify-center shrink-0
                  bg-realty-dark text-realty-cream text-[10px] font-semibold tracking-[.25em] uppercase
-                 px-8 py-[14px]
+                 px-8 py-[14px] w-full md:w-auto
                  transition-all duration-1000"
           :class="loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-3'"
         >

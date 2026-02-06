@@ -267,12 +267,12 @@ onMounted(() => {
           Ready to make your next move? Let's build a strategy tailored to your goals.
         </p>
 
-        <div class="flex items-center gap-4">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
           <NuxtLink
             to="/contact"
             class="services-btn inline-flex items-center justify-center
                    bg-realty-dark text-realty-cream text-[10px] sm:text-[11px] font-semibold tracking-[.25em] uppercase
-                   px-10 sm:px-12 py-[16px] sm:py-[18px]"
+                   px-10 sm:px-12 py-[16px] sm:py-[18px] w-full sm:w-auto"
           >
             Get Started
           </NuxtLink>

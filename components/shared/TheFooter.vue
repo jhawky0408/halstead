@@ -19,7 +19,7 @@ const services = [
     <!-- Background decoration -->
     <div class="absolute top-0 left-0 w-64 h-64 bg-realty-gold/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
 
-    <div class="max-w-7xl mx-auto px-6 lg:px-12 relative">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 lg:px-12 relative">
       <!-- Main footer grid -->
       <div class="grid grid-cols-2 md:grid-cols-4 gap-8 lg:gap-12 mb-12 md:mb-16">
         <!-- Brand Column -->
@@ -100,13 +100,13 @@ const services = [
             <h4 class="text-white font-semibold mb-1">Get Market Updates</h4>
             <p class="text-white/50 text-sm">Stay informed on Houston's luxury real estate market.</p>
           </div>
-          <form class="flex gap-3 w-full md:w-auto">
+          <form class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
             <input
               type="email"
               placeholder="Enter your email"
               class="flex-1 md:w-64 bg-white/5 border border-white/10 rounded-lg px-4 py-2.5 text-white text-sm placeholder:text-white/30 focus:outline-none focus:border-realty-gold/50 transition-colors"
             />
-            <button type="submit" class="btn-glow text-white px-6 py-2.5 rounded-lg text-sm font-medium whitespace-nowrap">
+            <button type="submit" class="btn-glow text-white px-6 py-2.5 rounded-lg text-sm font-medium whitespace-nowrap w-full sm:w-auto">
               Subscribe
             </button>
           </form>
@@ -114,7 +114,7 @@ const services = [
       </div>
 
       <!-- Bottom Bar -->
-      <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4" data-aos="fade-up" data-aos-delay="400">
+      <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left" data-aos="fade-up" data-aos-delay="400">
         <p class="text-white/40 text-xs">
           &copy; 2025 Halstead Realty. All Rights Reserved. DRE #01234567 &middot; CLHMS Certified
         </p>

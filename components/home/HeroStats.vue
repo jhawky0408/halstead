@@ -49,11 +49,11 @@ onMounted(() => {
       </div>
 
       <!-- Stats row -->
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-y-14 md:gap-y-16">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-y-10 md:gap-y-16">
         <div
           v-for="(stat, i) in stats"
           :key="stat.label"
-          class="group relative text-center px-4 md:px-6"
+          class="group relative text-center px-3 sm:px-4 md:px-6"
           :class="loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'"
           :style="{ transition: `all 1s ease ${400 + i * 150}ms` }"
         >
@@ -61,7 +61,7 @@ onMounted(() => {
           <div
             v-if="i > 0"
             class="absolute left-0 top-2 bottom-2 w-px bg-white/[0.06]"
-            :class="{ 'hidden lg:block': i === 2 }"
+            :class="{ 'hidden lg:block': i === 2, 'hidden sm:block': i === 1 || i === 3 }"
           />
 
           <!-- Value -->

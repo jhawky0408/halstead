@@ -108,7 +108,7 @@ onMounted(() => {
           to="/buyers"
           class="exp-btn-dark inline-flex items-center justify-center
                  bg-white text-[#1a1a1a] text-[10px] sm:text-[11px] font-semibold tracking-[.22em] uppercase
-                 px-8 sm:px-10 py-[16px] sm:py-[18px] min-w-[280px] sm:min-w-[300px]"
+                 px-6 sm:px-10 py-[16px] sm:py-[18px] w-full sm:w-auto sm:min-w-[300px]"
         >
           Schedule a Buyer&rsquo;s Consultation
         </NuxtLink>
@@ -116,7 +116,7 @@ onMounted(() => {
           to="/sellers"
           class="exp-btn-gold inline-flex items-center justify-center
                  text-white text-[10px] sm:text-[11px] font-semibold tracking-[.22em] uppercase
-                 px-8 sm:px-10 py-[16px] sm:py-[18px] min-w-[280px] sm:min-w-[300px]"
+                 px-6 sm:px-10 py-[16px] sm:py-[18px] w-full sm:w-auto sm:min-w-[300px]"
         >
           Schedule a Listing Consultation
         </NuxtLink>

@@ -78,7 +78,7 @@ onMounted(async () => {
               to="/contact"
               class="hero-cta-btn inline-flex items-center justify-center
                      bg-[#1a1a1a] text-white text-[11px] font-semibold tracking-[.25em] uppercase
-                     px-12 py-[18px] min-w-[260px]"
+                     px-10 sm:px-12 py-[16px] sm:py-[18px] w-full sm:w-auto sm:min-w-[260px]"
             >
               Book Halstead R.
             </NuxtLink>
